@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-fit-height">
+  <div class="canvas-shell">
+    <!-- DESKTOP CANVAS -->
+    <div class="canvas desktop-canvas" data-width="4480" data-height="2456">
+      <nav class="nav">
+        <div class="identity"><a class="avatar" href="index.html" aria-label="Home"></a><span>@Baodeyyy</span></div>
+        <div class="nav-line"></div>
+        <div class="nav-right">
+          <div class="pills">
+            <a class="pill" href="about.html">About</a>
+            <a class="pill" href="projects.html">Projects</a>
+            <a class="pill" href="contact.html">Contact</a>
+          </div>
+          <img class="toggle" src="assets/toggle-desktop.svg" alt="">
+          <a class="hamburger" href="projects.html" aria-label="Menu"></a>
+        </div>
+      </nav>
+
+      <!-- Top-left: Instagram round glass button + clickable Gmail -->
+      <div class="contact-social">
+        <a class="ig-round-btn" href="https://instagram.com/baodeyyy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" ry="5.5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.6" cy="6.4" r="1.1" fill="#ffffff" stroke="none"></circle>
+          </svg>
+        </a>
+        <button type="button" class="contact-email" data-copy-email="baodeyyy.baonguyen@gmail.com" title="Click to copy email">
+          baodeyyy.baonguyen<br>@gmail.com
+        </button>
+      </div>
+
+      <!-- Right: CardNormal CSS glass contact card (1fr labels+button | 3fr inputs) -->
+      <form class="contact-panel contact-panel--glass" onsubmit="return false;">
+        <div class="contact-grid-desktop">
+          <label class="contact-label" for="c-name">Your name</label>
+          <input id="c-name" class="field" type="text" aria-label="Your name">
+
+          <label class="contact-label" for="c-email">Your email</label>
+          <input id="c-email" class="field" type="email" aria-label="Your email">
+
+          <div class="contact-label-col">
+            <label class="contact-label" for="c-msg">Inquiry details</label>
+            <button type="submit" class="contact-send-btn">Send</button>
+          </div>
+          <textarea id="c-msg" class="field field--area" aria-label="Inquiry details"></textarea>
+        </div>
+      </form>
+
+      <!-- Bottom-left: Heading aligned at page margin -->
+      <h1 class="contact-heading">
+        <svg class="contact-arrow" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M98 96 H46 Q30 96 30 80 V22"></path>
+          <path d="M12 42 L30 22 L48 42"></path>
+        </svg>
+        <span class="ui-wave-target">Contact Bao</span>
+      </h1>
+
+      <div class="footer">© 2026 Baodeyyy. All Rights Reserved.</div>
+    </div>
+
+    <!-- MOBILE CANVAS -->
+    <div class="canvas mobile-canvas" data-width="768" data-height="1883">
+      <nav class="nav">
+        <div class="identity"><a class="avatar" href="index.html" aria-label="Home"></a><span>@Baodeyyy</span></div>
+        <div class="nav-line"></div>
+        <div class="nav-right"><img class="toggle" src="assets/toggle-mobile.svg" alt=""><a class="hamburger" href="projects.html" aria-label="Menu"></a></div>
+      </nav>
+
+      <!-- Top heading aligned at mobile margin -->
+      <h1 class="contact-heading">
+        <svg class="contact-arrow" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 24 H70 Q86 24 86 40 V98"></path>
+          <path d="M68 78 L86 98 L104 78"></path>
+        </svg>
+        <span class="ui-wave-target">Contact Bao</span>
+      </h1>
+
+      <!-- 1-column glass contact card with disappearing dark placeholders -->
+      <form class="contact-panel contact-panel--glass" onsubmit="return false;">
+        <div class="contact-grid-mobile">
+          <input class="field" type="text" aria-label="Your name" placeholder="Your name">
+          <input class="field" type="email" aria-label="Your email" placeholder="Your email">
+          <textarea class="field field--area" aria-label="Inquiry details" placeholder="Inquiry details"></textarea>
+          <button type="submit" class="contact-send-btn">Send</button>
+        </div>
+      </form>
+
+      <!-- Bottom-left: Instagram round glass button + clickable Gmail -->
+      <div class="contact-social">
+        <a class="ig-round-btn" href="https://instagram.com/baodeyyy" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" ry="5.5"></rect>
+            <circle cx="12" cy="12" r="4.2"></circle>
+            <circle cx="17.6" cy="6.4" r="1.1" fill="#ffffff" stroke="none"></circle>
+          </svg>
+        </a>
+        <button type="button" class="contact-email" data-copy-email="baodeyyy.baonguyen@gmail.com" title="Click to copy email">
+          baodeyyy.baonguyen<br>@gmail.com
+        </button>
+      </div>
+
+      <div class="footer">© 2026 Baodeyyy. All Rights Reserved.</div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/framer-motion@10.16.4/dist/framer-motion.js"></script>
+  <script src="bg-water.js"></script>
+  <script src="ui.js"></script>
+  <script src="control.js"></script>
+</body>
+</html>
